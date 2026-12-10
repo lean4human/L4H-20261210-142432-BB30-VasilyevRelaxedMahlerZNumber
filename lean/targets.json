@@ -9,5 +9,33 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261210-142432-BB30-VasilyevRelaxedMahlerZNumber",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Does there exist a real number $\\xi>0$ such that\n$$\n\\displaystyle 0 < \\left\\{\\xi\\left(\\frac{3}{2}\\right)^n\\right\\} \\le \\frac{3}{5}\n$$\nfor every $n\\in\\{0,1,2,\\ldots\\}$?",
+          "title": "Vasilyev’s relaxed Mahler Z-number problem",
+          "value": "The condition on the fractional parts follows from an affirmative answer to Question 7.11, which asks for an orbit of the up step that avoids one residue class modulo 4."
+        },
+        "zh": {
+          "statement": "是否存在实数 $\\xi>0$，使得对每个 $n\\in\\{0,1,2,\\ldots\\}$ 都有\n$$\n\\displaystyle 0 < \\left\\{\\xi\\left(\\frac{3}{2}\\right)^n\\right\\} \\le \\frac{3}{5}\n$$\n？",
+          "title": "瓦西里耶夫的放宽版马勒 Z 数问题",
+          "value": "第 7.11 问考察是否有全程避开模 4 的一个剩余类的上升轨道。它的肯定答案会推出本题对分数部分的要求。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Oleg Vasilyev"
+        ],
+        "locator": "§5.5 “Mahler’s Z-numbers,” final paragraph, printed and PDF p. 27. The last sentence asks the same existence question for the interval $(0,3/5]$ in place of $[0,1/2)$.",
+        "path": "README.md",
+        "prior_credit": "Oleg Vasilyev poses the interval variant and shows that a chain tail avoiding 3 modulo 4 gives a witness. The classical Z-number existence question is due to Kurt Mahler (1968), cited as [13].",
+        "revision": "ae685174a6b8fb63537512c5a17fc09ac272fcf2",
+        "sha256": "47b0c39eba61876a7c9813b0f09f17695a6bbf30c7b9529a6308b378bc7b2bf9"
+      },
+      "state": "preparing",
+      "target_digest": "a68a86b1ed095181118f3beda13949c3c9ae4c5e0745f3e2cf8736d9e29ab113"
+    }
+  }
 }

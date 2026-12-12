@@ -28,11 +28,11 @@
         "authors": [
           "Oleg Vasilyev"
         ],
-        "locator": "§5.5 “Mahler’s Z-numbers,” final paragraph, printed and PDF p. 27. The last sentence asks the same existence question for the interval $(0,3/5]$ in place of $[0,1/2)$.",
+        "locator": "Section 5.5 on Mahler’s Z-numbers, final paragraph on printed and PDF page 27. The last sentence asks the same existence question with zero excluded and three fifths included, in place of the classical interval that includes zero and excludes one half.",
         "path": "README.md",
         "prior_credit": "Oleg Vasilyev poses the interval variant and shows that a chain tail avoiding 3 modulo 4 gives a witness. The classical Z-number existence question is due to Kurt Mahler (1968), cited as [13].",
-        "revision": "ae685174a6b8fb63537512c5a17fc09ac272fcf2",
-        "sha256": "47b0c39eba61876a7c9813b0f09f17695a6bbf30c7b9529a6308b378bc7b2bf9"
+        "revision": "fbba2a179b77352199d13d8c4d4c06c619f1cf43",
+        "sha256": "9d6eb522f54f50a1e629cd78c05bab9cfd69f2293402e964cf8836a70bef6ab0"
       },
       "state": "preparing",
       "target_digest": "a68a86b1ed095181118f3beda13949c3c9ae4c5e0745f3e2cf8736d9e29ab113"

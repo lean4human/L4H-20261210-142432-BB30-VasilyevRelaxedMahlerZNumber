@@ -32,7 +32,11 @@ Location: Section 5.5 on Mahler’s Z-numbers, final paragraph on printed and PD
 
 Oleg Vasilyev poses the interval variant and shows that a chain tail avoiding 3 modulo 4 gives a witness. The classical Z-number existence question is due to Kurt Mahler (1968), cited as [13].
 
-Previous manuscript commit: `ae685174a6b8fb63537512c5a17fc09ac272fcf2`
+Previous manuscript commit: `fbba2a179b77352199d13d8c4d4c06c619f1cf43`
+
+## 中文题名
+
+瓦西里耶夫的放宽版马勒 Z 数问题
 
 ## 中文题面
 
@@ -42,6 +46,18 @@ $$
 $$
 ？
 
+## 中文假设
+
+对实数 $t$，记其分数部分为 $\{t\}=t-\lfloor t\rfloor$，其中 $\lfloor t\rfloor$ 是不超过 $t$ 的最大整数。
+
 ## 中文来源说明
 
 Oleg Vasilyev，《Up or down at every integer: Collatz-type maps of arbitrary sets and the up-down graph》，arXiv:2611.20344v2（2026 年 11 月 18 日）。第 5.5 节关于马勒 Z 数的最后一段，印刷页与 PDF 均为第 27 页。末句提出相同的存在性问题，将区间改为下端零不含、上端五分之三含在内。经典区间下端包含零、上端不含二分之一。 分数部分的记号见印刷页与 PDF 第 5 页。
+
+## Mathematical value
+
+An affirmative answer to Question 7.11 would supply an infinite up-step chain tail that avoids residue three modulo four from its start, which implies the required fractional-part bound.
+
+## 中文价值说明
+
+第 7.11 问考察是否存在一条从起点起一直避开模四余三的无限上升链尾。这样的链尾会推出本题对分数部分的要求。

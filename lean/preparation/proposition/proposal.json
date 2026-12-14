@@ -1,0 +1,93 @@
+{
+  "clauses": [
+    {
+      "excerpt": "Does there exist a real number $\\xi>0$ such that",
+      "id": "positive-real-witness",
+      "lean_fragment": "∃ ξ : ℝ, 0 < ξ ∧",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "for every $n\\in\\{0,1,2,\\ldots\\}$?",
+      "id": "all-nonnegative-indices",
+      "lean_fragment": "∀ n : ℕ,",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "For real $t$, the fractional part is $\\{t\\}=t-\\lfloor t\\rfloor$, where $\\lfloor t\\rfloor$ is the greatest integer at most $t$.",
+      "id": "fractional-part-definition",
+      "lean_fragment": "Int.fract (ξ * ((3 : ℝ) / 2) ^ n)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "\\displaystyle 0 < \\left\\{\\xi\\left(\\frac{3}{2}\\right)^n\\right\\} \\le \\frac{3}{5}",
+      "id": "orbit-and-interval",
+      "lean_fragment": "let f := Int.fract (ξ * ((3 : ℝ) / 2) ^ n)\n      0 < f ∧ f ≤ (3 : ℝ) / 5",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-c9c22baeb754453cb747b4e275d5621f525520b5",
+  "reading": {
+    "en": {
+      "contribution": "The Lean target states the relaxed existence question. Vasilyev’s conditional argument uses a tail of up-step iterates that avoids 3 modulo 4. Its parity sequence has no two consecutive ones, and the normalized limit gives the required fractional-part bound.",
+      "credit": "Oleg Vasilyev poses the relaxed question and proves the conditional implication in §5.5 of arXiv:2611.20344v2 (18 November 2026). Kurt Mahler posed the classical question in 1968, cited as [13] in that paper.",
+      "motivation": "Mahler’s classical question asks whether a positive real has all fractional parts along multiplication by successive powers of 3/2 in [0, 1/2). Vasilyev asks the corresponding question for (0, 3/5].",
+      "statement": "Does there exist a real number $\\xi>0$ such that\n$$\n\\displaystyle 0 < \\left\\{\\xi\\left(\\frac{3}{2}\\right)^n\\right\\} \\le \\frac{3}{5}\n$$\nfor every $n\\in\\{0,1,2,\\ldots\\}$?",
+      "title": "Vasilyev’s relaxed Mahler Z-number problem"
+    },
+    "zh": {
+      "contribution": "Lean 目标陈述放宽后的存在性问题。瓦西里耶夫的条件推导使用一条始终避开模 4 余 3 的上升链尾。其奇偶序列不会出现连续的两个 1，归一化极限给出所需的分数部分界。",
+      "credit": "Oleg Vasilyev 在 2026 年 11 月 18 日的 arXiv:2611.20344v2 第 5.5 节提出放宽问题并证明条件蕴含。Kurt Mahler 于 1968 年提出经典问题，见该文参考文献 [13]。",
+      "motivation": "马勒的经典问题询问是否存在一个正实数，使它乘以 3/2 的各个非负整数次幂后，分数部分始终落在 [0, 1/2)。瓦西里耶夫提出了区间为 (0, 3/5] 的对应问题。",
+      "statement": "是否存在实数 $\\xi>0$，使得对每个 $n\\in\\{0,1,2,\\ldots\\}$ 都有\n$$\n\\displaystyle 0 < \\left\\{\\xi\\left(\\frac{3}{2}\\right)^n\\right\\} \\le \\frac{3}{5}\n$$\n？",
+      "title": "瓦西里耶夫的放宽版马勒 Z 数问题"
+    }
+  },
+  "repository": "lean4human/L4H-20261210-142432-BB30-VasilyevRelaxedMahlerZNumber",
+  "review_scope": {
+    "boundary_cases": "The condition at n = 0 is the interval test on the fractional part of ξ. A zero fractional part fails, exactly 3/5 passes the test, and ξ = 0 fails the witness condition.",
+    "correspondence": {
+      "conclusion": "For each n, the fractional part of ξ(3/2)^n is strictly positive and at most 3/5.",
+      "correspondence": "The existential binder over ℝ and positivity conjunct precede the universal binder over ℕ. The local definition f evaluates Int.fract on the displayed product, and the final conjunction records the two endpoints in order.",
+      "definitions": "The notation on p. 5 defines the real fractional part by subtracting the floor. Int.fract applies that definition to ξ times the nth power of the real ratio 3/2.",
+      "hypotheses": "The witness must be a positive real. The index ranges over all nonnegative integers, and each instance uses the same witness.",
+      "reviewer": "site-review-XV3XbGN5uRByxL4CKzT2bozDxcqCFssYR8K_Ty6EiDk",
+      "scope": "The target states the existence question posed at the end of §5.5. The classical interval, the residue avoidance question, and the chain-tail implication supply background and motivation.",
+      "source_statement": "arXiv:2611.20344v2 §5.5 starts on p. 26 with Mahler’s existence question for a positive real and every n ≥ 0. The closing paragraph on p. 27 asks the same question with the fractional-part interval (0, 3/5]."
+    },
+    "dependencies": "The statement imports Mathlib.Algebra.Order.Floor.Ring and Mathlib.Data.Real.Archimedean for its floor and real-number setting. The external conditional construction uses Lemma 2.1(a), (d) and a residue-avoiding chain tail.",
+    "domains": "The witness and the entire fractional-part argument are real. The explicit ℝ annotations ensure real division in both 3/2 and 3/5. The exponent is a natural number and begins at zero.",
+    "nonvacuity": "The existence claim must supply one positive ξ that passes the interval test at every n, starting at zero. The universal clause has no premise that can make those tests vacuous.",
+    "preparer": "site-publication-c9c22baeb754453cb747b4e275d5621f525520b5",
+    "reviewer": "site-review-XV3XbGN5uRByxL4CKzT2bozDxcqCFssYR8K_Ty6EiDk",
+    "source_sha256": "6e4858d2dd7ea1a0d571431e139802e1fb31e596431897b2d82f890c2e2b2b78",
+    "target_digest": "a68a86b1ed095181118f3beda13949c3c9ae4c5e0745f3e2cf8736d9e29ab113"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Oleg Vasilyev"
+    ],
+    "locator": "Section 5.5 on Mahler’s Z-numbers, final paragraph on printed and PDF page 27. The last sentence asks the same existence question with zero excluded and three fifths included, in place of the classical interval that includes zero and excludes one half.",
+    "path": "README.md",
+    "prior_credit": "Oleg Vasilyev poses the interval variant and shows that a chain tail avoiding 3 modulo 4 gives a witness. The classical Z-number existence question is due to Kurt Mahler (1968), cited as [13].",
+    "revision": "c9c22baeb754453cb747b4e275d5621f525520b5",
+    "sha256": "6e4858d2dd7ea1a0d571431e139802e1fb31e596431897b2d82f890c2e2b2b78"
+  },
+  "source_digest": "6e4858d2dd7ea1a0d571431e139802e1fb31e596431897b2d82f890c2e2b2b78",
+  "sources": {
+    "README.md": {
+      "sha256": "6e4858d2dd7ea1a0d571431e139802e1fb31e596431897b2d82f890c2e2b2b78"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.Algebra.Order.Floor.Ring\nimport Mathlib.Data.Real.Archimedean\n\n/-- The fractional-part existence question for (0, 3/5] in Vasilyev §5.5. -/\ndef wishpool_target_prop : Prop :=\n  ∃ ξ : ℝ, 0 < ξ ∧\n    ∀ n : ℕ,\n      let f := Int.fract (ξ * ((3 : ℝ) / 2) ^ n)\n      0 < f ∧ f ≤ (3 : ℝ) / 5\n",
+    "state": "preparing",
+    "target_digest": "a68a86b1ed095181118f3beda13949c3c9ae4c5e0745f3e2cf8736d9e29ab113"
+  },
+  "target_id": "proposition"
+}

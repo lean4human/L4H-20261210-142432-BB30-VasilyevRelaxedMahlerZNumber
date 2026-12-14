@@ -16,12 +16,12 @@
         "en": {
           "statement": "Does there exist a real number $\\xi>0$ such that\n$$\n\\displaystyle 0 < \\left\\{\\xi\\left(\\frac{3}{2}\\right)^n\\right\\} \\le \\frac{3}{5}\n$$\nfor every $n\\in\\{0,1,2,\\ldots\\}$?",
           "title": "Vasilyev’s relaxed Mahler Z-number problem",
-          "value": "The condition on the fractional parts follows from an affirmative answer to Question 7.11, which asks for an orbit of the up step that avoids one residue class modulo 4."
+          "value": "An affirmative answer to Question 7.11 would supply an infinite up-step chain tail that avoids residue three modulo four from its start, which implies the required fractional-part bound."
         },
         "zh": {
           "statement": "是否存在实数 $\\xi>0$，使得对每个 $n\\in\\{0,1,2,\\ldots\\}$ 都有\n$$\n\\displaystyle 0 < \\left\\{\\xi\\left(\\frac{3}{2}\\right)^n\\right\\} \\le \\frac{3}{5}\n$$\n？",
           "title": "瓦西里耶夫的放宽版马勒 Z 数问题",
-          "value": "第 7.11 问考察是否有全程避开模 4 的一个剩余类的上升轨道。它的肯定答案会推出本题对分数部分的要求。"
+          "value": "第 7.11 问考察是否存在一条从起点起一直避开模四余三的无限上升链尾。这样的链尾会推出本题对分数部分的要求。"
         }
       },
       "source": {
@@ -31,8 +31,8 @@
         "locator": "Section 5.5 on Mahler’s Z-numbers, final paragraph on printed and PDF page 27. The last sentence asks the same existence question with zero excluded and three fifths included, in place of the classical interval that includes zero and excludes one half.",
         "path": "README.md",
         "prior_credit": "Oleg Vasilyev poses the interval variant and shows that a chain tail avoiding 3 modulo 4 gives a witness. The classical Z-number existence question is due to Kurt Mahler (1968), cited as [13].",
-        "revision": "fbba2a179b77352199d13d8c4d4c06c619f1cf43",
-        "sha256": "9d6eb522f54f50a1e629cd78c05bab9cfd69f2293402e964cf8836a70bef6ab0"
+        "revision": "c9c22baeb754453cb747b4e275d5621f525520b5",
+        "sha256": "6e4858d2dd7ea1a0d571431e139802e1fb31e596431897b2d82f890c2e2b2b78"
       },
       "state": "preparing",
       "target_digest": "a68a86b1ed095181118f3beda13949c3c9ae4c5e0745f3e2cf8736d9e29ab113"

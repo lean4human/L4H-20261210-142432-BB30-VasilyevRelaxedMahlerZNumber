@@ -24,6 +24,30 @@
           "value": "第 7.11 问考察是否存在一条从起点起一直避开模四余三的无限上升链尾。这样的链尾会推出本题对分数部分的要求。"
         }
       },
+      "review": {
+        "boundary_cases": "The condition at n = 0 is the interval test on the fractional part of ξ. A zero fractional part fails, exactly 3/5 passes the test, and ξ = 0 fails the witness condition.",
+        "correspondence": {
+          "conclusion": "For each n, the fractional part of ξ(3/2)^n is strictly positive and at most 3/5.",
+          "correspondence": "The existential binder over ℝ and positivity conjunct precede the universal binder over ℕ. The local definition f evaluates Int.fract on the displayed product, and the final conjunction records the two endpoints in order.",
+          "definitions": "The notation on p. 5 defines the real fractional part by subtracting the floor. Int.fract applies that definition to ξ times the nth power of the real ratio 3/2.",
+          "hypotheses": "The witness must be a positive real. The index ranges over all nonnegative integers, and each instance uses the same witness.",
+          "reviewer": "site-review-XV3XbGN5uRByxL4CKzT2bozDxcqCFssYR8K_Ty6EiDk",
+          "scope": "The target states the existence question posed at the end of §5.5. The classical interval, the residue avoidance question, and the chain-tail implication supply background and motivation.",
+          "source_statement": "arXiv:2611.20344v2 §5.5 starts on p. 26 with Mahler’s existence question for a positive real and every n ≥ 0. The closing paragraph on p. 27 asks the same question with the fractional-part interval (0, 3/5]."
+        },
+        "dependencies": "The statement imports Mathlib.Algebra.Order.Floor.Ring and Mathlib.Data.Real.Archimedean for its floor and real-number setting. The external conditional construction uses Lemma 2.1(a), (d) and a residue-avoiding chain tail.",
+        "domains": "The witness and the entire fractional-part argument are real. The explicit ℝ annotations ensure real division in both 3/2 and 3/5. The exponent is a natural number and begins at zero.",
+        "evidence": {
+          "audit_sha256": "2742ab4e361f0bc6a600b2488568b31f9e7df757b5daae1d3d9c30b18b8bf517",
+          "owner_pull_request": 1,
+          "proposal_sha256": "b9790c89cd8056839dd7fb0a60456b3ae257f9576611e6a98eeab3fcd8ff7eb8"
+        },
+        "nonvacuity": "The existence claim must supply one positive ξ that passes the interval test at every n, starting at zero. The universal clause has no premise that can make those tests vacuous.",
+        "preparer": "site-publication-c9c22baeb754453cb747b4e275d5621f525520b5",
+        "reviewer": "site-review-XV3XbGN5uRByxL4CKzT2bozDxcqCFssYR8K_Ty6EiDk",
+        "source_sha256": "6e4858d2dd7ea1a0d571431e139802e1fb31e596431897b2d82f890c2e2b2b78",
+        "target_digest": "a68a86b1ed095181118f3beda13949c3c9ae4c5e0745f3e2cf8736d9e29ab113"
+      },
       "source": {
         "authors": [
           "Oleg Vasilyev"
@@ -34,7 +58,7 @@
         "revision": "c9c22baeb754453cb747b4e275d5621f525520b5",
         "sha256": "6e4858d2dd7ea1a0d571431e139802e1fb31e596431897b2d82f890c2e2b2b78"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "a68a86b1ed095181118f3beda13949c3c9ae4c5e0745f3e2cf8736d9e29ab113"
     }
   }
